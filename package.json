@@ -1,0 +1,16 @@
+{
+  "name": "ayulestari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website - Ayu Lestari",
+  "scripts": {
+    "dev:web": "cd web && npm run dev",
+    "dev:cms": "cd cms && npm run develop",
+    "dev": "concurrently \"npm run dev:web\" \"npm run dev:cms\"",
+    "build:web": "cd web && npm run build",
+    "build:cms": "cd cms && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
