@@ -41,11 +41,10 @@ export function AboutContent({ about }: AboutContentProps) {
             >
                 <h2 className="text-xl font-semibold mb-6 flex items-center gap-2">
                     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary">
-                        <path d="m18 16 4-4-4-4" />
-                        <path d="m6 8-4 4 4 4" />
-                        <path d="m14.5 4-5 16" />
+                        <path d="M12 20h9" />
+                        <path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z" />
                     </svg>
-                    Skills & Technologies
+                    Skills & Keahlian
                 </h2>
                 <div className="flex flex-wrap gap-2">
                     {about.skills.map((skill, i) => (
@@ -86,21 +85,21 @@ export function AboutContent({ about }: AboutContentProps) {
                     {[
                         {
                             period: "2023 — Present",
-                            role: "Senior Software Engineer",
-                            company: "Tech Startup",
-                            description: "Memimpin pengembangan frontend dengan React dan Next.js. Membangun design system dan meningkatkan performa aplikasi.",
+                            role: "Senior Social Media Strategist",
+                            company: "Brand Agency Jakarta",
+                            description: "Memimpin strategi social media untuk 10+ brand nasional. Meningkatkan engagement rate rata-rata 250% dan mengelola budget iklan sosial senilai ratusan juta rupiah.",
                         },
                         {
                             period: "2021 — 2023",
-                            role: "Full Stack Developer",
-                            company: "Digital Agency",
-                            description: "Mengembangkan berbagai proyek web untuk klien dengan berbagai tech stack. REST API, database design, dan frontend development.",
+                            role: "Social Media Manager",
+                            company: "Digital Marketing Agency",
+                            description: "Mengelola akun social media untuk klien dari berbagai industri. Content planning, community management, influencer collaboration, dan analytics reporting.",
                         },
                         {
                             period: "2019 — 2021",
-                            role: "Frontend Developer",
-                            company: "Software House",
-                            description: "Membangun antarmuka pengguna yang responsif dan interaktif. Fokus pada React ecosystem dan CSS modern.",
+                            role: "Content Creator & Specialist",
+                            company: "E-commerce Startup",
+                            description: "Membuat konten kreatif untuk Instagram, TikTok, dan YouTube. Membangun brand voice dan visual identity dari nol hingga 100K+ followers.",
                         },
                     ].map((exp, i) => (
                         <motion.div

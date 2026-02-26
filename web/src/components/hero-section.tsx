@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
@@ -61,21 +62,45 @@ export function HeroSection({ title, subtitle }: HeroSectionProps) {
 
             {/* Content */}
             <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
+                {/* Profile photo */}
+                <motion.div
+                    initial={{ scale: 0.5, opacity: 0 }}
+                    animate={{ scale: 1, opacity: 1 }}
+                    transition={{ duration: 0.8, ease: "easeOut" }}
+                    className="mb-8 flex justify-center"
+                >
+                    <div className="relative">
+                        {/* Gradient ring */}
+                        <div className="absolute -inset-1 rounded-full gradient-bg opacity-70 blur-sm" />
+                        <div className="relative w-28 h-28 md:w-36 md:h-36 rounded-full overflow-hidden border-2 border-background shadow-2xl shadow-primary/20">
+                            <Image
+                                src="/images/profile-hero.jpg"
+                                alt="Ayu Lestari"
+                                fill
+                                className="object-cover"
+                                priority
+                            />
+                        </div>
+                        {/* Online dot */}
+                        <div className="absolute bottom-1 right-1 md:bottom-2 md:right-2 w-4 h-4 rounded-full gradient-bg border-2 border-background animate-pulse" />
+                    </div>
+                </motion.div>
+
                 <motion.div
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
+                    transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
                 >
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass mb-8 text-sm text-muted-foreground">
+                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass mb-6 text-sm text-muted-foreground">
                         <span className="w-2 h-2 rounded-full gradient-bg animate-pulse" />
-                        Available for new projects
+                        Available for collaboration
                     </div>
                 </motion.div>
 
                 <motion.h1
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
+                    transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
                     className="text-5xl md:text-7xl font-bold tracking-tight mb-6"
                 >
                     <span className="gradient-text">{title}</span>
@@ -84,7 +109,7 @@ export function HeroSection({ title, subtitle }: HeroSectionProps) {
                 <motion.p
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+                    transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
                     className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed"
                 >
                     {subtitle}
@@ -93,7 +118,7 @@ export function HeroSection({ title, subtitle }: HeroSectionProps) {
                 <motion.div
                     initial={{ y: 30, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
+                    transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
                     className="flex items-center justify-center gap-4"
                 >
                     <Link href="/about">

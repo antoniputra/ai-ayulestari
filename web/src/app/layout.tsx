@@ -16,12 +16,12 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Ayu Lestari — Software Engineer & Creative Developer",
+    default: "Ayu Lestari — Social Media Strategist & Content Creator",
     template: "%s — Ayu Lestari",
   },
   description:
-    "Personal website Ayu Lestari. Software Engineer & Creative Developer yang passionate tentang web development dan UI/UX design.",
-  keywords: ["software engineer", "web developer", "next.js", "react", "portfolio"],
+    "Personal website Ayu Lestari. Social Media Strategist & Content Creator yang membantu brand membangun kehadiran digital yang kuat.",
+  keywords: ["social media strategist", "content creator", "digital marketing", "instagram", "tiktok", "brand strategy"],
 };
 
 export default function RootLayout({
